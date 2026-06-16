@@ -1,0 +1,233 @@
+/* 🌟 Global Styling - Unified Blue Theme */
+:root {
+  --primary-color: #007bff;  /* Vibrant Blue */
+  --dark-blue: #0056b3;      /* Darker Blue */
+  --light-blue:#f4f7fc;     /* Soft Blue */
+  --text-color: #333;        /* Dark Grey */
+  --white: #ffffff;          /* White */
+  --shadow-color: rgba(0, 0, 0, 0.15);
+}
+
+/* 📌 Elegant Contact Section */
+.contact-section {
+  background: var(--light-blue);
+  color: var(--text-color);
+  padding: 60px 30px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0px 5px 15px var(--shadow-color);
+}
+
+/* 📞 Contact Content */
+.contact-content {
+  max-width: 600px;
+  margin: 0 auto 30px;
+}
+
+.contact-content h2 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: var(--primary-color);
+}
+
+.contact-content p {
+  font-size: 18px;
+  margin: 8px 0;
+  line-height: 1.6;
+}
+
+.contact-content a {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease-in-out;
+}
+
+.contact-content a:hover {
+  color: var(--dark-blue);
+}
+
+/* 🌍 Social Icons */
+.social-icons {
+  margin-top: 15px;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin: 0 12px;
+  font-size: 22px;
+  color: var(--text-color);
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: var(--primary-color);
+  transform: scale(1.2);
+}
+
+/* 🔖 Contact Links */
+.contact-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* 📌 Category Boxes */
+.category {
+  background: var(--white);
+  padding: 20px;
+  width: 250px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px var(--shadow-color);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.category:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px var(--shadow-color);
+}
+
+.category h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: var(--primary-color);
+  border-bottom: 2px solid var(--primary-color);
+  padding-bottom: 8px;
+}
+
+/* 📋 Category List */
+.category ul {
+  list-style: none;
+  padding: 0;
+}
+
+.category ul li {
+  margin: 8px 0;
+}
+
+.category ul li a {
+  color: var(--text-color);
+  font-size: 16px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.category ul li a:hover {
+  color: var(--primary-color);
+}
+
+/* 🏷️ Footer */
+footer {
+  margin-top: 40px;
+  font-size: 16px;
+}
+
+footer a {
+  color: var(--primary-color);
+  font-weight: bold;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: var(--dark-blue);
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 768px) {
+  .contact-section {
+      padding: 40px 20px;
+  }
+  
+  .contact-links {
+      flex-direction: column;
+      align-items: center;
+  }
+
+  .category {
+      width: 90%;
+  }
+}
+
+/* ✨ Query Box - Professional Rectangular Style */
+.query-box {
+  background: var(--white);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0px 5px 15px var(--shadow-color);
+  width: 80%;
+  max-width: 500px;
+  margin: 30px auto;
+  text-align: center;
+  border-left: 5px solid var(--primary-color);
+  border-right: 5px solid var(--primary-color);
+  transition: all 0.3s ease-in-out;
+}
+
+.query-box:hover {
+  transform: translateY(-3px);
+}
+
+.query-box h3 {
+  font-size: 22px;
+  color: var(--text-color);
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.query-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.query-box input,
+.query-box textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.query-box input:focus,
+.query-box textarea:focus {
+  border-color: var(--primary-color);
+  outline: none;
+  box-shadow: 0px 4px 8px rgba(0, 123, 255, 0.2);
+}
+
+.query-box textarea {
+  height: 80px;
+  resize: none;
+}
+
+.query-box button {
+  background: linear-gradient(135deg, var(--primary-color), var(--dark-blue));
+  color: var(--white);
+  padding: 12px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: uppercase;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.query-box button:hover {
+  background: linear-gradient(135deg, var(--dark-blue), #004080);
+  transform: translateY(-2px);
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .query-box {
+    width: 90%;
+    max-width: 95%;
+  }
+}

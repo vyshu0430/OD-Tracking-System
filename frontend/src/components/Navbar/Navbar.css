@@ -1,0 +1,130 @@
+/* Whole navbar wrapper */
+.navbar-container {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Navbar inner content */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 30px;
+}
+
+/* Logo */
+.navbar-logo {
+  height: 70px;
+  width: auto;
+  cursor: pointer;
+}
+
+/* Navbar menu list */
+.navbar-menu {
+  display: flex;
+  list-style: none;
+  gap: 100px;
+}
+
+.navbar-menu li {
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar-menu li a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #555;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.navbar-menu li .icon {
+  font-size: 24px;
+  margin-bottom: 4px;
+}
+
+.navbar-menu li span {
+  font-size: 14px;
+}
+
+.navbar-menu li.active a {
+  color: #6a00f4;
+  font-weight: bold;
+  position: relative;
+}
+
+.navbar-menu li.active a::after {
+  content: '';
+  width: 6px;
+  height: 6px;
+  background-color: #6a00f4;
+  border-radius: 50%;
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Right section */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Notification icon */
+.navbar-notification {
+  position: relative;
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+}
+
+.notification-icon {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 15px;
+}
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 80px; /* ✅ Adds space between notification and signup */
+}
+
+
+.dot {
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  width: 10px;
+  height: 10px;
+  background-color: red;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+/* Signup Button */
+.signup-button {
+  padding: 8px 16px;
+  background-color: #6a00f4;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.signup-button:hover {
+  background-color: #5200c6;
+}
+
+
